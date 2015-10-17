@@ -50,9 +50,8 @@ if everything went OK you will the following messages inn the CMake window
 Your built project is now  inside the **build** folder. 
 
 ### Development Environments
-* [Setting up vivaVideo in XCode]()
+* [Setting up vivaVideo in XCode](https://github.com/asolis/vivaVideo/wiki/Setting-up-vivaVideo-in-XCode)
 * [Setting up vivaVideo in Visual Studio 2013]()
-
 
 
 

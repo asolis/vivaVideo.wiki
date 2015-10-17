@@ -27,9 +27,28 @@ e.g. /Users/**username**/vivaVideo/build/
 
 If the folder doesn't exist CMake will ask for permission to create the specified folder for you. 
 
-### Add OpenCV to your **videoProject**
+### Add OpenCV to your **videoVideo** project
 
-Inside CMake click the **Configure** button
+Inside CMake click the **Configure** button and specify the generator for this project
+
+Set the OpenCV_DIR to your installed OpenCV folder containing these files:
+* OpenCVConfig-version.cmake
+* OpenCVConfig.cmake
+
+
+Click the **Configure** button again and make sure CMake finds your OpenCV installation.
+
+Click the **Generate** button. 
+
+if everything went OK you will the following messages inn the CMake window 
+>>Project name: videoVideo
+
+>>Configuring done
+
+>>Generating done
+
+Your built project is now  inside the **build** folder. 
+
 
 
 

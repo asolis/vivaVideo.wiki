@@ -1,7 +1,7 @@
 ### Requirements
 Before starting to use the **vivaVideo** project,  you need to install the OpenCV library and the CMake cross-platform build system for your platform: 
 * [OpenCV](http://opencv.org/quickstart.html) (recommended version 2.4.xx)
-* [CMake](https://cmake.org) (recommended version > 2.8)
+* [CMake](https://cmake.org) (recommended version > 3.2.x)
 
 After installing OpenCV and CMake in your system,  clone the **vivaVideo** repository 
 

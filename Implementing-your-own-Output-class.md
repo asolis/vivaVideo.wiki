@@ -1,0 +1,1 @@
+Implementing your own Output class

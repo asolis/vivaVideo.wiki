@@ -1,7 +1,9 @@
-**VivaVideo** is a base project to create your own C++ OpenCV computer vision algorithms. 
+## Welcome to the vivaVideo Wiki
 
-Enclosed in this project you will find the **vivalib** C++ framework.
-The vivaVideo project uses the **vivalib** concurrent framework
+**VivaVideo** is a base project to create your own C++ OpenCV algorithms. 
+
+Enclosed in this project you will find the **vivalib** framework.
+The **vivaVideo** project uses our **vivalib** concurrent framework
  to process video and image sequences with OpenCV. 
  
 The VIVA prefix makes reference to the Research Lab which I am a member of ([VIVA Lab](http://www.site.uottawa.ca/research/viva/index.html)).
@@ -22,3 +24,12 @@ which makes a nice prefix name for the purpose of this base project and library.
 
 ### Supported Platforms
 Mac, Linux, Windows
+
+### Getting Started
+* Setting up your development environment
+* Using the vivalib framework
+* Create your own project
+
+### Extending the vivalib framework
+* Create your own Input method
+* Create your own Output method

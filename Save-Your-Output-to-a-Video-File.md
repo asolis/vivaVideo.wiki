@@ -49,7 +49,7 @@ A fourth argument specifies the video codec to use for your output (Note: OpenCV
 Ptr<Output> output = new VideoOutput("video.avi", Size(640,480), 30, CODEC::MPEG4);
 ```
 
-**WINDOWS USER** you can specify the  fourth argument with the value CODEC::LIST. OpenCV will show a popup windows with the available codecs in your system and allow you to select one from the list. 
+**WINDOWS USER** _you can specify the  fourth argument with the value CODEC::LIST. OpenCV will show a popup windows with the available codecs in your system and allow you to select one from the list._ 
 
 
 A fifth argument specifies the OpenCV color space conversion code to apply to the **output** images generated in the lambda function. By default no code conversion is applied to the images (i.e. default value - 1). 

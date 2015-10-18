@@ -2,8 +2,8 @@
 * [Setting up your environment](https://github.com/asolis/vivaVideo/wiki/Setting-up-your-development-environment)
  1. [Xcode](https://github.com/asolis/vivaVideo/wiki/Xcode)
  2. [Visual Studio](https://github.com/asolis/vivaVideo/wiki/Visual-Studio)
-* The vivalib framework
-* Quick Start
+* [The vivalib framework](https://github.com/asolis/vivaVideo/wiki/The-vivalib-framework)
+* [Quick Start](https://github.com/asolis/vivaVideo/wiki/Quick-Start)
  1. Select an Input Device
  2. Select an Output Device
  3. Handling Mouse and Keyboard Events

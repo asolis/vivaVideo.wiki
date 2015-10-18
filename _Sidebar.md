@@ -1,7 +1,7 @@
 * [Home](https://github.com/asolis/vivaVideo/wiki)
 * [Setting up your environment](https://github.com/asolis/vivaVideo/wiki/Setting-up-your-development-environment)
  1. [Xcode](https://github.com/asolis/vivaVideo/wiki/Xcode)
- 2. [Visual Studio]((https://github.com/asolis/vivaVideo/wiki/Visual-Studio))
+ 2. [Visual Studio](https://github.com/asolis/vivaVideo/wiki/Visual-Studio))
 * The vivalib framework
 * Quick Start
  1. Select an Input Device

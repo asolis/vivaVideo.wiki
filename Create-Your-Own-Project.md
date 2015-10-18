@@ -34,9 +34,10 @@ Rebuild the project using the CMake tool.
 
 Modify the **CMakeLists.txt** file at the root of your clone project.
 
-Look for the following lines inside the file and replace the project name and rebuild the project using the CMake tool. 
+Look for the following lines and replace the project's name. 
 
 ```
 # define the project name
 set(project_name "vivaVideo")
 ```
+Rebuild the project using the CMake tool. 

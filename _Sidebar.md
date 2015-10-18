@@ -5,8 +5,8 @@
 * [The vivalib framework](https://github.com/asolis/vivaVideo/wiki/The-vivalib-framework)
 * [Quick Start](https://github.com/asolis/vivaVideo/wiki/Quick-Start)
  1. [Select an Input Device](https://github.com/asolis/vivaVideo/wiki/Select-an-Input-device)
-    1. Camera
-    2. Video File
+    1. [Camera](https://github.com/asolis/vivaVideo/wiki/Access-a-Connected-Camera)
+    2. [Video File](https://github.com/asolis/vivaVideo/wiki/Access-a-Video-File)
     3. Web Stream
     4. Image Sequence
     5. Image Files

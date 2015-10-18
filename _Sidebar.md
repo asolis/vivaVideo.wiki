@@ -5,11 +5,11 @@
 * [The vivalib framework](https://github.com/asolis/vivaVideo/wiki/The-vivalib-framework)
 * [Quick Start](https://github.com/asolis/vivaVideo/wiki/Quick-Start)
  1. [Select an Input Device](https://github.com/asolis/vivaVideo/wiki/Select-an-Input-device)
-    a. Camera Input
-    b. Video Input
-    c. Web Stream Input
-    d. Image Sequence Input
-    e. Image List Input
+    1. Camera Input
+    2. Video Input
+    3. Web Stream Input
+    4. Image Sequence Input
+    5. Image List Input
  2. Select an Output Device
  3. Handling Mouse and Keyboard Events
  4. Channel Buffer size

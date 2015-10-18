@@ -1,3 +1,5 @@
+##The vivaVideo framework in Xcode. 
+
 ### Requirements 
 * Opencv > 2.4.x
 * CMake > 3.2.x

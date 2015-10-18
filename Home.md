@@ -26,9 +26,10 @@ It also means {"alive"|"cheers"} in Spanish.
 Mac, Linux, Windows
 
 ### Getting Started
-* [Setting up your development environment](https://github.com/asolis/vivaVideo/wiki/1.-Setting-up-your-development-environment)
-* [Using the vivalib framework](https://github.com/asolis/vivaVideo/wiki/2.-vivalib framework)
-* Create your own project
+* [Setting up your development environment](https://github.com/asolis/vivaVideo/wiki/Setting-up-your-development-environment)
+* [The vivalib framework](https://github.com/asolis/vivaVideo/wiki/2.-vivalib framework)
+* [Quick Start]()
+* [Create your own project]()
 
 ### Extending the vivalib framework
 * Create your own Input method

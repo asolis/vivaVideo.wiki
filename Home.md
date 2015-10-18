@@ -26,7 +26,7 @@ It also means {"alive"|"cheers"} in Spanish.
 Mac, Linux, Windows
 
 ### Getting Started
-* [Setting up your development environment](https://github.com/asolis/vivaVideo/wiki/Setting-up-your-development-environment)
+* [Setting up your development environment](https://github.com/asolis/vivaVideo/wiki/1.-Setting-up-your-development-environment)
 * Using the vivalib framework
 * Create your own project
 

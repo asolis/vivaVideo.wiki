@@ -27,7 +27,7 @@ The **setInput** method sets the **Processor** class to use the input instance (
 processor.setInput(input)
 ```
 
-You can force the image size of your input by passing a second argument specifying the desired resolution. If you would like to use the device original resolution a value of Size(-1,-1) should be passed (i.e. default value Size(-1,-1)).
+You can force the image size of your input by passing a second argument specifying the desired resolution. If you would like to use the image original resolutions a value of Size(-1,-1) should be passed (i.e. default value Size(-1,-1)).
 
 ```C++
 Ptr<Input> input = new SequenceInput("img_%02d.jpg", Size(640,480));

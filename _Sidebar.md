@@ -11,11 +11,9 @@
 * Create your own Input Class
 * Create your own Output Class
 * Create your own Project
-
 * API Reference
   1. Processor Class
   2. Input Class
   3. Ouput Class
   4. ProcessFrame Class
   5. MouseListener and KeyboardListener Classes
-

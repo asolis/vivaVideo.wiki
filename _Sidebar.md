@@ -1,5 +1,5 @@
 * [Home](https://github.com/asolis/vivaVideo/wiki)
-* Setting up your environment
+* [Setting up your environment](https://github.com/asolis/vivaVideo/wiki/Setting-up-your-development-environment)
  1. Xcode
  2. Visual Studio
 * The vivalib framework

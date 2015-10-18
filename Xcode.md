@@ -1,9 +1,24 @@
 ##The vivaVideo framework in Xcode. 
 
 ### Requirements 
-* Opencv > 2.4.x
-* CMake > 3.2.x
-* Xcode > 7.x.x
+* [OpenCV](http://opencv.org) > 2.4.x
+* [CMake](https://cmake.org) > 3.2.x
+* [Xcode](https://developer.apple.com/xcode/download/) > 7.x.x
+
+### OpenCV
+
+If you haven't installed OpenCV already, we recommend to use **[HomeBrew](http://brew.sh)** (The missing package manager for OS X).
+
+Open a terminal and run the following command
+```
+ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+
+Run the following command in the Terminal prompt to install OpenCV
+```
+brew install homebrew/science/opencv
+```
+
 
 ### CMake
 Open CMake and point your source folder to your working copy repository (e.g. /Users/andres/vivaVideo)

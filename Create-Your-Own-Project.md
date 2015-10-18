@@ -30,7 +30,7 @@ set(OpenCV_LIBRARIES "opencv_video;opencv_ts;opencv_imgproc;opencv_highgui;openc
 
 Rebuild the project using the CMake tool. 
 
-## Change your project name
+## Change the project name
 
 Modify the **CMakeLists.txt** file at the root of your clone project.
 

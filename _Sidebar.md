@@ -8,8 +8,8 @@
     1. [Camera](https://github.com/asolis/vivaVideo/wiki/Access-a-Connected-Camera)
     2. [Video File](https://github.com/asolis/vivaVideo/wiki/Access-a-Video-File)
     3. [Web Stream](https://github.com/asolis/vivaVideo/wiki/Access-a-Web-Video-Stream)
-    4. Image Sequence
-    5. Image Files
+    4. [Image Sequence](https://github.com/asolis/vivaVideo/wiki/Access-an-Image-Sequence)
+    5. [Image Files]()
  2. Select an Output Device
  3. Handling Mouse and Keyboard Events
  4. Channel Buffer size

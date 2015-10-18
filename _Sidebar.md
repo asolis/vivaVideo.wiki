@@ -7,6 +7,11 @@
  1. Select an Input Device
  2. Select an Output Device
  3. Handling Mouse and Keyboard Events
+ 4. Channel Buffer size
+* Create your own Input Class
+* Create your own Output Class
+* Create your own Project
+
 * API Reference
   1. Processor Class
   2. Input Class
@@ -14,6 +19,3 @@
   4. ProcessFrame Class
   5. MouseListener and KeyboardListener Classes
 
-* Create your own Input Class
-* Create your own Output Class
-* Create your own Project

@@ -11,7 +11,7 @@
     4. [Image Sequence](https://github.com/asolis/vivaVideo/wiki/Access-an-Image-Sequence)
     5. [Image Folder](https://github.com/asolis/vivaVideo/wiki/Access-a-Folder-Containing-Images)
  2. [Select an Output Device](https://github.com/asolis/vivaVideo/wiki/Selecting-an-Output-Device)
-    1. Video file
+    1. [Video file](https://github.com/asolis/vivaVideo/wiki/Save-Your-Output-to-a-Video-File)
     2. Image Output
  3. Handling Mouse and Keyboard Events
  4. Channel Buffer size

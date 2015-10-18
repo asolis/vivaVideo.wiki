@@ -7,7 +7,6 @@
  1. Select an Input Device
  2. Select an Output Device
  3. Handling Mouse and Keyboard Events
-
 * API Reference
   1. Processor Class
   2. Input Class

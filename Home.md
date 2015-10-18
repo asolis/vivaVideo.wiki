@@ -29,7 +29,7 @@ Mac, Linux, Windows
 * [Setting up your development environment](https://github.com/asolis/vivaVideo/wiki/Setting-up-your-development-environment)
 * [The vivalib framework](https://github.com/asolis/vivaVideo/wiki/The-vivalib-framework)
 * [Quick Start](https://github.com/asolis/vivaVideo/wiki/Quick-Start)
-* Create your own project
+* [Create your own project](https://github.com/asolis/vivaVideo/wiki/Create-Your-Own-Project)
 
 ### Extending the vivalib framework
 * Create your own Input method

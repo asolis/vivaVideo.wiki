@@ -1,6 +1,7 @@
 ## Quick Start
 Let's start with a  **vivalib** program that access the default camera, extract image frames from the camera and display them in a window. 
-This is a good starting code to check if your development environment is correctly set up.
+
+_This is a good starting code to check if your development environment is correctly set up._
 
 All the **vivalib** classes and functions are placed into the **viva** namespace. Therefore, to access this functionality from your code, use the **viva::** specifier or **using namespace viva;** directive:
 
@@ -23,11 +24,12 @@ int main(int argc, const char * argv[])
 
 The **Processor** class is the core of the **vivalib** API. We will always create an instance of this class, 
 initialize some of its members and finally call the **run()** routine. 
-To stop the program select the main window and press the ESC key. 
+
+To stop the program select the main window (i.e. "Process Output") and press the ESC key. 
 
 ## Create your algorithm
 
-There are several option how to pass a routine to the **Processor** class. 
+There are several options to pass a routine to the **Processor** class in the **vivalib** framework. 
 To showcase the possibilities let's implement an Edge detector routine that process every frame from the default webcam and display it in a window.
 
 ###Using a **lambda** function:
@@ -168,6 +170,6 @@ int main(int argc, const char * argv[])
 
 More information about handling mouse and keyboard events can be found in the [Handling Mouse and Keyboard Events]() page.
 
-Continue learning the framework by defining different input sources and saving your outputs:
-* [Selecting an Input device]()
-* [Selecting an Output device]()
+Continue learning the framework by selecting different inputs and saving your results to disk:
+* [Select an Input source]()
+* [Save your work to disk]()

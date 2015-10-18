@@ -1,12 +1,6 @@
-The **vivalib** framework provides a couple of useful classes to select different output devices such as:
-* video file
-* saving images to a folder
-
-You could also extend the framework by [Creating an Output Class]()
-
 The **vivalib** framework provides a couple of useful classes for different output devices such as:
-* video file -  **VideoOutput**
-* saving images to a folder - **ImageOutput**
+* video file -  **[VideoOutput](https://github.com/asolis/vivaVideo/wiki/Save-Your-Output-to-a-Video-File)**
+* saving images to a folder - **[ImageOutput](https://github.com/asolis/vivaVideo/wiki/Save-Your-Output-to-a-Folder)**
 
 The **vivalib** framework uses and extends the functionalities of OpenCV's VideoWriter API by implementing a set
 of classes that follow the **Output** class interface of our framework. It creates a separated thread that writes images generated from your framework and save them to disk.

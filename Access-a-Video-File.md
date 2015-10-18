@@ -20,7 +20,7 @@ int main(int argc, const char * argv[])
     return 0;
 }
 ```
-The VideoInput class takes an string as its first argument, the filename – name of the opened video file (eg. video.avi).
+The VideoInput class takes a string as its first argument, the filename – name of the opened video file (eg. video.avi).
 
 The **setInput** method sets the **Processor** class to use the input instance (i.e. VideoInput). 
 ```C++

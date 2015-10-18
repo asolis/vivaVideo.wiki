@@ -9,7 +9,7 @@
     2. [Video File](https://github.com/asolis/vivaVideo/wiki/Access-a-Video-File)
     3. [Web Stream](https://github.com/asolis/vivaVideo/wiki/Access-a-Web-Video-Stream)
     4. [Image Sequence](https://github.com/asolis/vivaVideo/wiki/Access-an-Image-Sequence)
-    5. [Image Files](https://github.com/asolis/vivaVideo/wiki/Access-a-Folder-Containing-Images)
+    5. [Image Folder](https://github.com/asolis/vivaVideo/wiki/Access-a-Folder-Containing-Images)
  2. Select an Output Device
  3. Handling Mouse and Keyboard Events
  4. Channel Buffer size

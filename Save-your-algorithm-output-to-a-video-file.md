@@ -1,0 +1,1 @@
+https://github.com/asolis/vivaVideo/wiki/Selecting-an-Output-Device

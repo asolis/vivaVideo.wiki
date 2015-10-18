@@ -33,4 +33,4 @@ Mac, Linux, Windows
 
 ### Extending the vivalib framework
 * [Create your own Input method](https://github.com/asolis/vivaVideo/wiki/Create-Your-Own-Input-Class)
-* Create your own Output method
+* [Create your own Output method](https://github.com/asolis/vivaVideo/wiki/Create-Your-Own-Output-Class)

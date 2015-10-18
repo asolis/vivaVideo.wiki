@@ -5,8 +5,7 @@
 * [CMake](https://cmake.org) > 3.2.x
 * [Xcode](https://developer.apple.com/xcode/download/) > 7.x.x
 
-### OpenCV
-
+### OpenCV (Optional installation method)
 If you haven't installed OpenCV already, we recommend to use **[HomeBrew](http://brew.sh)** (The missing package manager for OS X).
 
 Open a terminal and run the following command

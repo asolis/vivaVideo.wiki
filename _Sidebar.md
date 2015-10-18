@@ -15,7 +15,7 @@
     2. [Image Output](https://github.com/asolis/vivaVideo/wiki/Save-Your-Output-to-a-Folder)
  3. [Handling Mouse and Keyboard Events](https://github.com/asolis/vivaVideo/wiki/Handling-Mouse-and-Keyboard-Events)
  4. Channel Buffer size
-* Create your own Input Class
+* [Create your own Input Class](https://github.com/asolis/vivaVideo/wiki/Create-Your-Own-Input-Class)
 * Create your own Output Class
 * [Create your own Project](https://github.com/asolis/vivaVideo/wiki/Create-Your-Own-Project)
 * API Reference

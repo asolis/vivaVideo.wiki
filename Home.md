@@ -1,6 +1,6 @@
 ## Welcome to the vivaVideo Wiki
 
-**VivaVideo** is a base project to create your own C++ OpenCV algorithms. 
+**VivaVideo** is a base project to create your own C++ video-based OpenCV algorithms. 
 
 Enclosed in this project you will find the **vivalib** framework.
 The **vivaVideo** project uses the **vivalib** framework

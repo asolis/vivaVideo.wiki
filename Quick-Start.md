@@ -1,5 +1,5 @@
-## Quick Start
-Let's start with a  **vivalib** program that access the default camera, extract image frames from the camera and display them in a window. 
+## Using your code with the vivalib framework
+Let's start with a  **vivalib** program that access the default camera, extract the image from the camera and display them in a window. 
 
 _This is a good starting code to check if your development environment is correctly set up._
 

@@ -20,7 +20,7 @@ int main(int argc, const char * argv[])
     return 0;
 }
 ```
-The ImageListInput class takes a string as its first argument, filename - path to the folder containing the images (e.g. "path/to/folder/") and list them in alphabetically order. Only images files will be processed from this folder.   
+The ImageListInput class takes a string as its first argument, filename - path to the folder containing the images (e.g. "path/to/folder/") and list them in alphabetically order. Only images files will be processed from this folder.  Alternatively, you could specify a vector of string with path to single files instead of a containing folder.
 
 The **setInput** method sets the **Processor** class to use the input instance (i.e. ImageListInput). 
 ```C++

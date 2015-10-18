@@ -17,7 +17,7 @@
  4. Channel Buffer size
 * Create your own Input Class
 * Create your own Output Class
-* Create your own Project
+* [Create your own Project](https://github.com/asolis/vivaVideo/wiki/Create-Your-Own-Project)
 * API Reference
   1. Processor Class
   2. Input Class

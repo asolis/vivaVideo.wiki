@@ -1,4 +1,4 @@
-* Home
+* [Home](https://github.com/asolis/vivaVideo/wiki)
 * Setting up your environment
  1. Xcode
  2. Visual Studio

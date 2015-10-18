@@ -1,0 +1,1 @@
+create an input class

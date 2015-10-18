@@ -172,4 +172,4 @@ More information about handling mouse and keyboard events can be found in the [H
 
 Continue learning the framework by selecting different inputs and saving your results to disk:
 * [Select an Input source]()
-* [Save your work to disk]()
+* [Save your results to disk]()

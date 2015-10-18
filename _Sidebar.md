@@ -7,7 +7,7 @@
  1. [Select an Input Device](https://github.com/asolis/vivaVideo/wiki/Select-an-Input-device)
     1. [Camera](https://github.com/asolis/vivaVideo/wiki/Access-a-Connected-Camera)
     2. [Video File](https://github.com/asolis/vivaVideo/wiki/Access-a-Video-File)
-    3. Web Stream
+    3. [Web Stream](https://github.com/asolis/vivaVideo/wiki/Access-a-Web-Video-Stream)
     4. Image Sequence
     5. Image Files
  2. Select an Output Device

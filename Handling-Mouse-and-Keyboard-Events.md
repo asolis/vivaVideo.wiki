@@ -4,6 +4,7 @@ If your algorithm needs to handle Mouse and Keyboard events you need to
 2. Implement the actions in the mouse and keyboard event methods
 3. Tell the **Processor** class to listen to mouse events with _.listenToMouseEvents()_ method
 4. Tell the **Processor** class to listen to keyboard events with _.listenToKeyboardEvents()_ method
+5. Implement the _operator()(size_t frameN, Mat &input , Mat &output)_ with your implementation
 
 The following example displays a class that implement the _leftButtonDown_ and _keyboardInput_ events:
 
@@ -45,4 +46,4 @@ int main(int argc, const char * argv[])
 }
 ```
 
-For a complete list of available events check the MouseListener and KeyboardListener classes. 
+For a complete list of available events check the [MouseListener and KeyboardListener classes](https://github.com/asolis/vivaVideo/wiki/The-MouseListener-and-KeyboardListener-Classes). 

@@ -27,7 +27,7 @@ e.g. /Users/**username**/vivaVideo/**build**/
 
 CMake will ask for permission to create the **build** folder for you if it doesn't exist. Click yes. 
 
-### Add OpenCV to your **videoVideo** project
+### Add OpenCV to your **vivaVideo** project
 
 Click the **Configure** button and specify the generator for this project
 (e.g. Xcode, Visual Studio, make files, ... etc) 

@@ -1,9 +1,9 @@
 ### Requirements
-Before starting to use the **vivaVideo** project,  you need to install the OpenCV library and the CMake cross-platform build system for your platform: 
+Before using the **vivaVideo** base project,  you need to install the OpenCV library and CMake tool for your platform: 
 * [OpenCV](http://opencv.org/quickstart.html) (recommended version 2.4.xx)
 * [CMake](https://cmake.org) (recommended version > 3.2.x)
 
-After installing OpenCV and CMake in your system,  clone the **vivaVideo** repository 
+After installing OpenCV and CMake,  clone the **vivaVideo** repository:
 
 https://github.com/asolis/vivaVideo.git 
 
@@ -21,17 +21,19 @@ Open the CMake GUI and point the source code to your working copy path:
 
 e.g. /Users/**username**/vivaVideo
 
-Point CMake's build folder (i.e. "Where to build the binaries") to your build folder path:
+Point CMake's build folder (i.e. "Where to build the binaries") to a **build** folder path:
 
-e.g. /Users/**username**/vivaVideo/build/
+e.g. /Users/**username**/vivaVideo/**build**/
 
-If the folder doesn't exist CMake will ask for permission to create the specified folder for you. 
+CMake will ask for permission to create the **build** folder for you if it doesn't exist. Click yes. 
 
 ### Add OpenCV to your **videoVideo** project
 
-Inside CMake click the **Configure** button and specify the generator for this project
+Click the **Configure** button and specify the generator for this project
+(e.g. Xcode, Visual Studio, make files, ... etc) 
 
-Set the OpenCV_DIR to your installed OpenCV folder containing these files:
+Point the **OpenCV_DIR** variable to your installed OpenCV folder containing these files:
+
 * OpenCVConfig-version.cmake
 * OpenCVConfig.cmake
 
@@ -40,14 +42,14 @@ Click the **Configure** button again and make sure CMake finds your OpenCV insta
 
 Click the **Generate** button. 
 
-if everything went OK you will the following messages inn the CMake window 
->>Project name: videoVideo
+if everything went OK you will see the following messages 
+>>Project name: vivaVideo
 
 >>Configuring done
 
 >>Generating done
 
-Your built project is now  inside the **build** folder. 
+Your built project is now created inside your **build** folder. 
 
 ### Development Environments
 * [Setting up vivaVideo in XCode](https://github.com/asolis/vivaVideo/wiki/Setting-up-vivaVideo-in-XCode)

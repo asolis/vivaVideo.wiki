@@ -4,7 +4,7 @@ If your algorithm needs to handle Mouse and Keyboard events you need to
 2. Implement the actions in the mouse and keyboard event methods
 3. Tell the **Processor** class to listen to mouse events with _.listenToMouseEvents()_ method
 4. Tell the **Processor** class to listen to keyboard events with _.listenToKeyboardEvents()_ method
-5. Implement the ```C++ void operator()(size_t frameN, Mat &input , Mat &output) ``` with your implementation
+5. Implement the ```void operator()(size_t frameN, Mat &input , Mat &output){...} ``` with your algorithm
 
 The following example displays a class that implement the _leftButtonDown_ and _keyboardInput_ events:
 

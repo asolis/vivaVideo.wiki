@@ -32,5 +32,5 @@ Mac, Linux, Windows
 * [Create your own project](https://github.com/asolis/vivaVideo/wiki/Create-Your-Own-Project)
 
 ### Extending the vivalib framework
-* Create your own Input method
+* [Create your own Input method](https://github.com/asolis/vivaVideo/wiki/Create-Your-Own-Input-Class)
 * Create your own Output method

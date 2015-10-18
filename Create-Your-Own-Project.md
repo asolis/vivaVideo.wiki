@@ -8,7 +8,7 @@ While developing your project you might want to add files to your **vivaVideo** 
 Although you can use your IDE to add files to the project, this is NOT recommended. 
 This makes your project dependent of your Development Environment and difficult to share your solution. Instead you should add the files to your working copy folder and let CMake to regenerate the project. 
 
-To accomplish this, you should add your "*.h" and "*.cpp" files in the root of your cloned repository (e.g. /Users/**username**/vivaVideo/), at the same level of the existing *main.cpp* file. 
+To accomplish this, you need to add your "*.h" and "*.cpp" files in the root of your cloned repository (e.g. /Users/**username**/vivaVideo/), at the same level of the existing *main.cpp* file. 
 
 The specified CMake rules in **vivaVideo** base project will list and include files with "*.h" and "*.cpp" extensions and add them to your project solution. 
 

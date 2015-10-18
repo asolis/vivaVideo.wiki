@@ -2,8 +2,8 @@
 
 **VivaVideo** is a base project to create your own C++ OpenCV algorithms. 
 
-Enclosed in this project you will find the **vivalib** framework.
-The **vivaVideo** project uses our **vivalib** concurrent framework
+Enclosed in this project you also will find the **vivalib** framework.
+The **vivaVideo** project uses the **vivalib** concurrent framework
  to process video and image sequences with OpenCV. 
  
 The VIVA prefix makes reference to the Research Lab which I am a member of ([VIVA Lab](http://www.site.uottawa.ca/research/viva/index.html)).
@@ -15,7 +15,7 @@ The VIVA acronym stands for:
 * **A**utonomous Systems
 
 which makes a nice prefix name for the purpose of this base project and library. 
-
+It also means {"alive"|"cheers"} in Spanish. 
 
 ### Requirements
 * OpenCV 

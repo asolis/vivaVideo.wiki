@@ -1,4 +1,4 @@
-## Welcome to the vivaVideo Wiki
+## Welcome to the vivaVideo project
 
 **VivaVideo** is a base project to create your own C++ video-based OpenCV algorithms. 
 

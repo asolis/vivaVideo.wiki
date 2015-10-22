@@ -53,8 +53,7 @@ Your built project is now created inside your **build** folder.
 
 ### Development Environments
 * [Setting up vivaVideo in XCode](https://github.com/asolis/vivaVideo/wiki/1a.-Setting-up-your-environment-(Xcode))
-* Setting up vivaVideo in Visual Studio 2013
-
+* [Setting up vivaVideo in Visual Studio 2013](https://github.com/asolis/vivaVideo/wiki/Visual-Studio)
 
 
 

@@ -42,7 +42,7 @@ using namespace viva;
 int main(int argc, const char * argv[])
 {
     
-    auto processFrame = [](size_t frameN, Mat &input, Mat &output){
+    auto processFrame = [](const size_t frameN, const Mat &input, Mat &output){
         GaussianBlur(input, output, Size(7,7), 1.5, 1.5);
         Canny(output, output, 0, 30, 3);
     };
@@ -57,7 +57,7 @@ int main(int argc, const char * argv[])
 
 The **processFrame** function is a lambda function that takes three arguments 
 ```C++
-auto processFrame = [](size_t frameN, Mat &input, Mat &output){...}
+auto processFrame = [](const size_t frameN, const Mat &input, Mat &output){...}
 ```
 Each time a webcam frame is available, the **Processor** class will pass the frame to 
 the **processFrame** lambda function as the **input** image with its **frameN** number (i.e. number identifying the number of the frame currently passed to the function). 
@@ -71,7 +71,7 @@ Note that you don't need to display the image in your code. The **Processor** cl
 
 using namespace viva;
 
-void edge(size_t frameN, Mat &input, Mat &output)
+void edge(const size_t frameN, const Mat &input, Mat &output)
 {
     GaussianBlur(input, output, Size(7,7), 1.5, 1.5);
     Canny(output, output, 0, 30, 3);
@@ -89,7 +89,7 @@ int main(int argc, const char * argv[])
 }
 ```
 
-Similar to the lambda function, you just need to define a function with the same three parameters: frameN(size_t), input (Mat&), and output (Mat&).
+Similar to the lambda function, you just need to define a function with the same three parameters: frameN(const size_t), input (const Mat&), and output (Mat&).
 
 The lambda function and function pointer are a handy and fast way to prototype your algorithms.  
 
@@ -103,7 +103,7 @@ using namespace viva;
 class EdgeClass
 {
 public:
-    void operator()(size_t frameN, Mat &input, Mat &output)
+    void operator()(const size_t frameN,const Mat &input, Mat &output)
     {
         GaussianBlur(input, output, Size(7,7), 1.5, 1.5);
         Canny(output, output, 0, 30, 3);
@@ -138,7 +138,7 @@ using namespace viva;
 class EdgeClass : public ProcessFrame
 {
 public:
-    void operator()(size_t frameN, Mat &input, Mat &output)
+    void operator()(const size_t frameN, const Mat &input, Mat &output)
     {
         GaussianBlur(input, output, Size(7,7), 1.5, 1.5);
         Canny(output, output, 0, 30, 3);
@@ -168,7 +168,7 @@ int main(int argc, const char * argv[])
 }
 ```
 
-More information about handling mouse and keyboard events can be found in the [Handling Mouse and Keyboard Events]() page.
+More information about handling mouse and keyboard events can be found in the [Handling Mouse and Keyboard Events](https://github.com/asolis/vivaVideo/wiki/The-MouseListener-and-KeyboardListener-Classes) page.
 
 Continue learning the framework by selecting different inputs and saving your results to disk:
 * [Select an Input source]()

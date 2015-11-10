@@ -167,7 +167,7 @@ int main(int argc, const char * argv[])
 
 
 
-More information about handling mouse and keyboard events can be found in the [Handling Mouse and Keyboard Events]() page.
+More information about handling mouse and keyboard events can be found in the [Handling Mouse and Keyboard Events](https://github.com/asolis/vivaVideo/wiki/The-MouseListener-and-KeyboardListener-Classes) page.
 
 
 

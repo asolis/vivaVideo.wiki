@@ -12,7 +12,7 @@ using namespace viva;
 int main(int argc, const char * argv[])
 {
     
-    BatchProcessor processor;
+    BatchProcessor processor(2);
     processor.run();
     
     return 0;
@@ -21,7 +21,7 @@ int main(int argc, const char * argv[])
 ```
 
 The **BatchProcessor** class is the core of the **vivalib** API for batch processing. We will create an instance of this class, 
-initialize some of its members and finally call the **run()** routine. 
+initialize some of its members and finally call the **run()** routine. Note the number 2 as an argument to the class, this number specifies the number of frames to process in one iteration (i.e. default value is 10 if not specified);
 
 To stop the program select the main window (i.e. "Process Output") and press the ESC key. 
 
@@ -153,7 +153,7 @@ public:
 int main(int argc, const char * argv[])
 {
 
-    Ptr<BatchProcessFrame> blend = new Blending();
+    Ptr<BatchProcessFrame> blend = new Blending(2);
     BatchProcessor processor;
     processor.setBatchProcess(blend);
     processor.listenToMouseEvents();

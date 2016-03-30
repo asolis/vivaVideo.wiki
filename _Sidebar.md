@@ -19,6 +19,7 @@
 * [Create your own Input Class](https://github.com/asolis/vivaVideo/wiki/Create-Your-Own-Input-Class)
 * [Create your own Output Class](https://github.com/asolis/vivaVideo/wiki/Create-Your-Own-Output-Class)
 * [Create your own Project](https://github.com/asolis/vivaVideo/wiki/Create-Your-Own-Project)
+* [UML Class Diagram](https://github.com/asolis/vivaVideo/wiki/UML-Class-Diagram)
 * [API Reference](http://www.solism.ca/vivaVideo/index.html)
   1. Processor Class
   2. BatchProcessor Class
